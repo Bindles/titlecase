@@ -1,0 +1,16 @@
+[package]
+name = "titlecase"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.89"
+license = "MIT"
+authors = ["Bindles"]
+description = "Smart title casing shaped like Python titlecase 2.4.1."
+repository = "https://github.com/Bindles/titlecase"
+homepage = "https://bindles-rust-ports-7k5h3q.freebuff.site/docs/titlecase"
+readme = "README.md"
+keywords = ["rustports", "rust", "python"]
+categories = ["development-tools"]
+
+[dependencies]
+regex = { version = "1" }
